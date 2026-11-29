@@ -1,0 +1,93 @@
+:root {
+  --blauw: #1d4482;
+  --blauw-diep: #142f5c;
+  --oranje: #e8862a;
+  --papier: #fbfaf7;
+  --inkt: #1b2230;
+  --grijs: #5b6475;
+  --lijn: #e3e1db;
+  --kaart: #ffffff;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #11151d;
+    --inkt: #e9e7e1;
+    --grijs: #a3abba;
+    --lijn: #2a303c;
+    --kaart: #181d27;
+    --blauw: #8fb1ea;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--inkt);
+  font: 17px/1.6 var(--sans);
+}
+a { color: var(--blauw); text-underline-offset: 3px; }
+a:hover { color: var(--oranje); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+header.top { border-bottom: 1px solid var(--lijn); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.merk { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; color: var(--inkt); text-decoration: none; }
+.merk img { width: 32px; height: 32px; }
+nav a { margin-left: 22px; color: var(--grijs); text-decoration: none; font-size: 15px; }
+nav a:hover { color: var(--inkt); }
+
+.held { padding: 84px 0 64px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+.held h1 { font: 600 48px/1.12 var(--serif); margin: 0 0 18px; letter-spacing: -0.01em; }
+.held h1 em { font-style: normal; color: var(--oranje); }
+.held p.lead { font-size: 20px; color: var(--grijs); margin: 0 0 28px; max-width: 34em; }
+.held .icoon { width: 100%; max-width: 320px; justify-self: center; filter: drop-shadow(0 24px 40px rgba(20, 47, 92, .25)); }
+.knop { display: inline-block; background: var(--blauw-diep); color: #fff; padding: 13px 22px; border-radius: 10px; font-weight: 600; text-decoration: none; }
+.knop:hover { background: var(--oranje); color: #fff; }
+.klein { font-size: 14px; color: var(--grijs); margin-top: 12px; }
+
+.noot { background: var(--kaart); border: 1px solid var(--lijn); border-radius: 14px; padding: 22px 26px; margin: 0 0 72px; font: 16px/1.55 var(--serif); }
+.noot .label { font: 600 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--grijs); margin-bottom: 14px; }
+.noot .voor { color: var(--grijs); text-decoration: line-through; text-decoration-color: rgba(232, 134, 42, .7); }
+.noot .na { margin-top: 8px; }
+.noot sup { color: var(--oranje); font-family: var(--sans); font-weight: 700; margin-right: 4px; }
+
+h2 { font: 600 30px/1.2 var(--serif); margin: 0 0 28px; }
+.functies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 80px; }
+.functie { background: var(--kaart); border: 1px solid var(--lijn); border-radius: 14px; padding: 22px; }
+.functie h3 { margin: 0 0 8px; font-size: 17px; }
+.functie p { margin: 0; color: var(--grijs); font-size: 15.5px; }
+.functie .nr { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--oranje); color: #fff; font-weight: 700; font-size: 14px; margin-bottom: 12px; }
+
+.privacy-blok { border-top: 1px solid var(--lijn); border-bottom: 1px solid var(--lijn); padding: 48px 0; margin-bottom: 64px; display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
+.privacy-blok h2 { margin: 0; }
+.privacy-blok p { margin: 0 0 12px; color: var(--grijs); }
+
+footer { border-top: 1px solid var(--lijn); padding: 28px 0 40px; font-size: 14px; color: var(--grijs); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+footer a { color: var(--grijs); }
+footer .disclaimer { flex-basis: 100%; font-size: 13px; }
+
+/* juridische pagina's */
+.tekst { max-width: 720px; padding: 56px 0 72px; }
+.tekst h1 { font: 600 40px/1.15 var(--serif); margin: 0 0 8px; }
+.tekst .datum { color: var(--grijs); margin: 0 0 36px; }
+.tekst h2 { font-size: 22px; margin: 36px 0 10px; }
+.tekst p, .tekst li { color: var(--inkt); }
+.tekst ul { padding-left: 22px; }
+.tekst .kader { background: var(--kaart); border: 1px solid var(--lijn); border-left: 4px solid var(--oranje); border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .wrap { padding: 0 16px; }
+  nav a { margin-left: 14px; }
+  .held { grid-template-columns: 1fr; padding: 48px 0 40px; gap: 28px; }
+  .held .icoon { max-width: 180px; grid-row: 1; justify-self: start; }
+  .held h1 { font-size: 34px; }
+  .held p.lead { font-size: 18px; }
+  .functies { grid-template-columns: 1fr; }
+  .privacy-blok { grid-template-columns: 1fr; gap: 12px; }
+  .tekst h1 { font-size: 32px; }
+}
