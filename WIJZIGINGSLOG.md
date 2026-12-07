@@ -1,5 +1,11 @@
 # Wijzigingslog lexnoot.nl
 
+## 2026-12-07 — Lexnoot 0.2.2: Mac (genotariseerd) en Windows
+
+- **Wat:** downloadknoppen naar release v0.2.2 (`Lexnoot-0.2.2.dmg`, `Lexnoot-Setup-0.2.2.exe`); tekst „Mac en Windows”; rechtermuisklik-uitleg vervangen door SmartScreen-uitleg voor Windows; stijl `.knop-twee`.
+- **Backup:** git-commit vóór deze wijziging (e282d95); release v0.2.1 blijft bestaan.
+- **Herstel:** `git revert` van deze commit en push.
+
 ## 2026-11-29 — site live gezet
 
 - **Wat:** statische site (home, privacyverklaring, gebruiksvoorwaarden, 404) in openbare repo julian08100/lexnoot-website, GitHub Pages vanaf `main`, eigen domein `lexnoot.nl` (CNAME).
