@@ -48,6 +48,7 @@ nav a:hover { color: var(--inkt); }
 .knop-twee { margin-left: 8px; background: #fff; color: var(--blauw-diep); box-shadow: inset 0 0 0 2px var(--blauw-diep); }
 .knop:hover { background: var(--oranje); color: #fff; }
 .klein { font-size: 14px; color: var(--grijs); margin-top: 12px; }
+.controle code { font-size: 12px; overflow-wrap: anywhere; }
 
 .noot { background: var(--kaart); border: 1px solid var(--lijn); border-radius: 14px; padding: 22px 26px; margin: 0 0 72px; font: 16px/1.55 var(--serif); }
 .noot .label { font: 600 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--grijs); margin-bottom: 14px; }
